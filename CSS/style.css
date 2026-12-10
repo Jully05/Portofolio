@@ -88,3 +88,28 @@ nav a:hover {
   font-size: 0.9rem;
   margin-top: 0.5rem;
 }
+.item {
+  margin-bottom: 2rem;
+}
+.period {
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+.item ul {
+  margin-left: 1.25rem;
+  margin-top: 0.5rem;
+}
+.contact {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin-top: 1rem;
+}
+.contact a {
+  color: var(--accent);
+}
+footer {
+  text-align: center;
+  padding: 2rem;
+  opacity: 0.7;
+}
