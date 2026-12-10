@@ -4,7 +4,11 @@
   --accent: #38bdf8;
 }
 
-* { margin: 0; padding: 0; box-sizing: border-box; }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
 body {
   font-family: system-ui, sans-serif;
@@ -20,9 +24,18 @@ nav {
   padding: 1rem 2rem;
 }
 
-nav ul { display: flex; gap: 1.5rem; list-style: none; }
-nav a { color: var(--text); text-decoration: none; }
-nav a:hover { color: var(--accent); }
+nav ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+nav a {
+  color: var(--text);
+  text-decoration: none;
+}
+nav a:hover {
+  color: var(--accent);
+}
 
 .hero {
   min-height: 80vh;
@@ -32,5 +45,46 @@ nav a:hover { color: var(--accent); }
   padding: 0 2rem;
 }
 
-.hero h1 { font-size: 3rem; }
-.hero h2 { color: var(--accent); }
+.hero h1 {
+  font-size: 3rem;
+}
+.hero h2 {
+  color: var(--accent);
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: var(--accent);
+  color: var(--bg);
+  border-radius: 6px;
+  text-decoration: none;
+  width: fit-content;
+}
+
+.section {
+  padding: 4rem 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.section h2 {
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+.cards {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+.card {
+  background: #1e293b;
+  padding: 1.5rem;
+  border-radius: 10px;
+}
+.tech {
+  color: var(--accent);
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
